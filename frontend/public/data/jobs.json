@@ -1456,6 +1456,48 @@
     "application_status": null
   },
   {
+    "id": 123,
+    "company_name": "Okta",
+    "company": {
+      "name": "Okta"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Senior Software Engineer - (Java & System design)",
+    "location": "Bengaluru",
+    "department": "SW Eng - Applications-674",
+    "employment_type": "Full-time",
+    "url": "https://www.okta.com/company/careers/opportunity/7780376?gh_jid=7780376",
+    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Java Senior Software Engineer, Azure Integrations Team</strong></p> <p>We are looking for dynamic and collaborative software engineers to join the Azure Integrations team that focuses on integrations with Microsoft's Azure AD Identity Platform (Entra ID, MSGraph, etc). This is a hybrid role based out of our Bangalore office.</p> <p><strong>The Senior Software Engineer Opportunity</strong></p> <p>We are looking for experienced engineers that are passionate about building large-scale, mission-critical software in a fast-paced agile environment. The ideal candidate will share our passion and pride in the simple elegance and usability of our solution and will join an engineering team that strongly believes in automated testing and an iterative process to build high-quality next generation enterprise software.</p> <p><strong>What you\u2019ll be doing&nbsp;</strong></p> <ul> <li>Understand our Azure Integrations codebase and development process: Jira, Technical Designs, Code Review, Testing, and Deployment.</li> <li>Analyze, refine and shape requirements with product management and other stakeholders by asking the right questions and driving clarity.</li> <li>Provide support and handle incoming bugs and customer reported issues</li> <li>Work with various stakeholders to scope and plan engineering efforts to ensure project and feature launch success.&nbsp;</li> <li>Design and implement high-performance distributed scalable and fault-tolerant software components.&nbsp;&nbsp;</li> <li>Actively participate in PR reviews with the team</li> <li>Help mentor more junior team members</li> <li>Enjoy working across a cross-functional team consisting of QA, Product Management, Technical Support, Documentation, TPM and UX to create an extensible platform.&nbsp;</li> <li>Own features and/or systems and define their long-term health and observability and reliability metrics. &nbsp;</li> </ul> <p><strong>What you\u2019ll bring to the role</strong></p> <ul> <li>5+ years of software development experience building highly reliable, mission-critical software.&nbsp;</li> <li>Experience working with systems of scale ranging from monolithic applications to microservices.</li> <li>Experience with server-side technologies including caching, asynchronous processing, and multi-threading. We use Java, Spring, Hibernate, Redis.</li> <li>Ability to work effectively with distributed teams and people of various backgrounds</li> <li>Nice to have:</li> <ul> <li>experience working with Microsoft\u2019s Graph APIs - a RESTful web API that enables access Microsoft Cloud service resources, especially identity APIs</li> <li>experience with modern front end development such as ReactJS</li> </ul> <li>This is a hybrid role, 2 days in office as a minimum</li> </ul> <p><strong>Education and Training:</strong> B.S., MS, or PhD in Computer Science or related field<br><br></p> <p><em>#Linkedin_Hybrid</em></p> <p>P20033_3405674</p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-11-29T11:34:07.050114",
+    "match_score": 54.0,
+    "technical_score": 40.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: java, jira. Missing or unlisted keywords in master resume: agile, azure, microservices. Estimated required experience: ~5 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "java",
+        "jira"
+      ],
+      "missing_skills": [
+        "agile",
+        "azure",
+        "microservices"
+      ]
+    },
+    "key_matches": [
+      "java",
+      "jira"
+    ],
+    "missing_skills": [
+      "agile",
+      "azure",
+      "microservices"
+    ],
+    "application_status": null
+  },
+  {
     "id": 14,
     "company_name": "Zenoti",
     "company": {
