@@ -2382,54 +2382,6 @@
     "application_status": null
   },
   {
-    "id": 68,
-    "company_name": "Okta",
-    "company": {
-      "name": "Okta"
-    },
-    "ats_provider": "greenhouse",
-    "title": "Senior Software Engineer",
-    "location": "Bengaluru, India",
-    "department": "SW - Engineering Services-676",
-    "employment_type": "Full-time",
-    "url": "https://www.okta.com/company/careers/opportunity/8263823?gh_jid=8263823",
-    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><h3><strong>Title of Job: </strong>Sr<strong>. </strong>Software Engineer</h3> <p>We are looking for a Senior Software engineer who is passionate about writing the tools to integrate and support to build large-scale, high-demand software in a fast-paced agile environment. You will share our passion for test-driven development, continuous integration and automation to produce frequent high-quality releases.</p> <p>&nbsp;</p> <p>Our engineering team is fast, innovative and flexible; with a weekly release cycle and individual ownership. We expect great things from our engineers and reward them with stimulating new projects, emerging technologies and the chance to be part of a company that is changing the cloud computing landscape forever.</p> <p>&nbsp;</p> <p>You will get an opportunity to work in scaling our infrastructure to the next generation. Our scale is already huge in running tens of thousands of tests for every commit automatically.&nbsp; This comes with challenges in speed by reducing compute time from days to a few minutes.&nbsp;</p> <p><strong>Responsibilities:</strong></p> <ul> <li>You will be part of the team that builds, maintains, and improves our highly-automated build, release and testing infrastructure.</li> <li>Scripting, tools-building, and automation are paramount to Okta Engineering; everybody automates. You will be creating and coding tools for internal use to support continuous delivery.&nbsp;</li> <li>Team up with Development, QA and Ops to continuously innovate and enhance our build and automation infrastructure</li> <li>Collaborate with peers and stake-holders to create new tools/process/technology.&nbsp; We use the latest technology from AWS and you can experiment, recommend, and implement new technologies in our build and CI system.</li> <li>Work with internal customers to roll-out projects and process, monitor adoption, collect feedback, and fine-tune the project to respond to internal customers\u2019 needs.</li> </ul> <p><strong>Requirements:</strong></p> <ul> <li>3+ years of experience with one or more programming languages including Python, Go, Java, Javascript&nbsp;</li> <li>Good understanding of application development, micro services architecture and successful elements of a multi-service ecosystem</li> <li>Ability to coordinate cross-functional work towards task completion.</li> <li>Understanding of Agile methodologies is a plus.</li> <li>Past experience working on AWS or K8S&nbsp;</li> <li>Good understanding of virtualization, dynamic provisioning, Docker, AWS and Linux</li> <li>Experience in Kubernetes is a plus</li> <li>B.S. Computer Science or equivalent.</li> </ul> <p>Okta is an Equal Opportunity Employer.</p> <p>L1-Hybrid&nbsp;</p> <p>P22402_3575624</p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
-    "salary_range": null,
-    "status": "active",
-    "first_seen": "2026-11-14T17:56:55.850456",
-    "match_score": 45.9,
-    "technical_score": 12.5,
-    "experience_score": 95.0,
-    "reasoning": "Strong overlap on key technologies: java. Missing or unlisted keywords in master resume: agile, aws, docker, javascript, kubernetes. Estimated required experience: ~3 yrs (Profile matches: ~3.4 yrs).",
-    "match_details": {
-      "key_matches": [
-        "java"
-      ],
-      "missing_skills": [
-        "agile",
-        "aws",
-        "docker",
-        "javascript",
-        "kubernetes",
-        "linux",
-        "python"
-      ]
-    },
-    "key_matches": [
-      "java"
-    ],
-    "missing_skills": [
-      "agile",
-      "aws",
-      "docker",
-      "javascript",
-      "kubernetes",
-      "linux",
-      "python"
-    ],
-    "application_status": null
-  },
-  {
     "id": 100,
     "company_name": "Pure Storage",
     "company": {
