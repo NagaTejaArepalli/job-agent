@@ -892,6 +892,48 @@
     "application_status": null
   },
   {
+    "id": 125,
+    "company_name": "Commvault",
+    "company": {
+      "name": "Commvault"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Software Engineer (Python)",
+    "location": "Bangalore, India; Hyderbad, India; Pune, India",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "url": "https://job-boards.greenhouse.io/commvault/jobs/5440365008",
+    "description": "<div class=\"content-intro\"><p><strong>Recruitment Fraud Alert</strong></p> <p>We\u2019ve learned that scammers are impersonating Commvault team members\u2014including HR and leadership\u2014via email or text. These bad actors may conduct fake interviews and ask for personal information, such as your social security number. &nbsp;</p> <p><strong>What to know:</strong></p> <ul> <li>Commvault does&nbsp;<em>not</em>&nbsp;conduct interviews by email or text.</li> <li>We will never ask you to submit sensitive documents (including banking information, SSN, etc) before your first day.</li> <li>Commvault recruiters may contact prospective candidates through LinkedIn and other professional networking platforms regarding career opportunities. If you are unsure whether a recruiting communication is legitimate, review the profile to ensure they have a badge verifying them as a Commvault employee.</li> </ul> <p>If you suspect a recruiting scam, please contact us at <u><a href=\"mailto:wwrecruitingteam@commvault.com\">wwrecruitingteam@commvault.com</a>&nbsp;</u></p> <p>&nbsp;</p> <p><strong>About Commvault</strong></p> <p>Commvault (NASDAQ: CVLT) delivers continuous recovery for the AI era. We help organizations stay ready for constant disruption by returning critical data, applications, identities, and AI systems to a clean, trusted state. Our purpose-built recovery solutions span cloud-native and hybrid environments, leveraging AI to enable resilience at enterprise scale.</p></div><p><strong>Software Engineer (Python)-</strong><strong> </strong><strong>Product Development &amp; Automation</strong></p> <p><strong>The Opportunity</strong></p> <p>We have an outstanding career opportunity for a Software Engineer (Python) in Bengaluru and Hyderabad locations. As a Software Engineer, you will contribute to both product development and automation, building large-scale test frameworks, driving engineering quality, and helping the team adopt modern AI-assisted development practices. You will collaborate closely with senior and principal engineers, mentor peers, and help solve some of the most challenging customer and network problems escalated to engineering.</p> <p><strong>What you\u2019ll do</strong></p> <ul> <li>Work with a highly motivated team of engineers in a fast-paced environment.</li> <li>Design and build test automation frameworks and tools.</li> <li>Design and build large-scale automation frameworks, tools, and scale-test environments.</li> <li>Design and implement automated tests, including end-to-end integration tests and load/stress tests.</li> <li>Help drive adoption of best practices in testing and product quality.</li> <li>Drive adoption of agentic AI-assisted coding and AI agents to accelerate how the team builds and ships.</li> <li>Mentor and grow engineers through design discussions, code reviews, and technical coaching.</li> <li>Influence cross-team technical decisions and align implementations with the broader engineering direction.</li> <li>Collaborate through design discussions and code reviews, working with senior and principal engineers to align your work with the broader technical direction.</li> <li>Solve critical customer network problems escalated to engineering.</li> </ul> <p><strong>Who you are</strong></p> <ul> <li>Bachelor's degree required.</li> <li>Experience with virtualization and cloud administration</li> <li>Strong analytical skills and a proactive attitude</li> <li>Hands-on experience with both Windows and Unix operating systems</li> <li>Strong understanding of clustering and networking</li> <li>Experience with skills such as Python, Selenium C#, JavaScript, CPP, Ansible, or Terraform</li> <li>Scripting skills, particularly in Python, for automating tests</li> <li>Experience with debugging, unit testing, API testing, and test automation practices.</li> <li>Working knowledge of Git or another source-control system.</li> <li>Security and SaaS experience strongly preferred.</li> </ul> <p><strong>You\u2019ll love working here because:</strong></p> <ul> <li>Employee stock purchase plan (ESPP)</li> <li>Continuous professional development, product training, and career pathing</li> <li>Annual health check-ups, Car lease Program, and Tuition Reimbursement</li> <li>An inclusive company culture, an opportunity to join our Community Guilds</li> <li>Personal accident cover and Term life cover</li> </ul> <p>Ready to #makeyourmark at Commvault? Apply now!</p> <p>&nbsp;</p><div class=\"content-conclusion\"><div class=\"jd-info au-target\" data-ph-at-id=\"jobdescription-text\" data-ph-id=\"ph-page-element-page5-4e8TMw\"> <p>Commvault is an equal opportunity workplace and is an affirmative action employer. We are always committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status and we will not discriminate against on the basis of such characteristics or any other status protected by the laws or regulations in the locations where we work.</p> <p>Commvault\u2019s goal is to make interviewing inclusive and accessible to all candidates and employees. If you have a disability or special need that requires accommodation to participate in the interview process or apply for a position at Commvault, please email <a href=\"mailto:accommodations@commvault.com\" target=\"_blank\"><span class=\"WHY2\">accommodations@commvault.com</span></a>&nbsp;For any inquiries not related to an accommodation please reach out to&nbsp;<a href=\"mailto:wwrecruitingteam@commvault.com\" target=\"_blank\"><span class=\"WHY2\">wwrecruitingteam@commvault.com</span></a>.</p> <p>&nbsp;</p> <p><a href=\"https://www.commvault.com/privacy-policy\">Commvault's Privacy Policy </a></p> </div> <p>&nbsp;</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-01T20:30:03.393815",
+    "match_score": 72.0,
+    "technical_score": 60.0,
+    "experience_score": 95.0,
+    "reasoning": "Strong overlap on key technologies: api testing, git, selenium. Missing or unlisted keywords in master resume: javascript, python. Estimated required experience: ~3 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "api testing",
+        "git",
+        "selenium"
+      ],
+      "missing_skills": [
+        "javascript",
+        "python"
+      ]
+    },
+    "key_matches": [
+      "api testing",
+      "git",
+      "selenium"
+    ],
+    "missing_skills": [
+      "javascript",
+      "python"
+    ],
+    "application_status": null
+  },
+  {
     "id": 22,
     "company_name": "Airbnb",
     "company": {
@@ -926,44 +968,6 @@
     ],
     "missing_skills": [
       "jenkins"
-    ],
-    "application_status": null
-  },
-  {
-    "id": 34,
-    "company_name": "Toast",
-    "company": {
-      "name": "Toast"
-    },
-    "ats_provider": "greenhouse",
-    "title": "Staff Software Engineer, Care Experience",
-    "location": "Remote, US (India Eligible)",
-    "department": "R & D : Engineering : Customer Experience Platform",
-    "employment_type": "Full-time",
-    "url": "https://careers.toasttab.com/jobs?gh_jid=8278877",
-    "description": "<p>Toast creates technology to help restaurants and local businesses succeed in a digital world, helping business owners operate, increase sales, engage customers, and keep employees happy.</p> <p>The Care Experience team builds the systems and tools Toast\u2019s care agents rely on to support restaurants every day\u2014the foundation behind every phone call, chat conversation, and support case.</p> <p>This work directly determines how quickly restaurants get back up and running. When agents have fast, reliable tools with the right context, they resolve issues in minutes. When they don\u2019t, resolution slows\u2014and every delay in fixing a payment issue, menu problem, or device failure costs restaurants real revenue.</p> <p>We\u2019re rebuilding this experience from the ground up: migrating to a new omnichannel contact center platform and creating a true \u201csingle pane of glass\u201d for agents. That means bringing together customer data, account context, device state, case history, and operational tools into one unified system\u2014so agents can focus on solving problems, not piecing together information.</p> <p>As an engineer on this team, you\u2019ll help define and build that foundation for how hundreds of care agents support tens of thousands of restaurants. You\u2019ll drive the migration while also shaping what comes next\u2014integrating backend systems, designing workflows, and continuously improving the experience based on how agents actually work.</p> <p>This work requires strong empathy for internal customers and a willingness to operate within real constraints. You\u2019ll navigate complex integrations, vendor platform limitations, and real-time system dependencies\u2014all while ensuring the system is reliable enough to support a high-throughput, always-on support organization.</p> <p>As a Staff Software Engineer Tech Lead, you\u2019ll own projects end-to-end: building agent-facing features, improving system performance and reliability, and iterating based on real operational feedback. You\u2019ll partner closely with product, care operations, and engineering teams to turn day-to-day support challenges into tools that measurably improve how support is delivered.</p> <p>If you\u2019re motivated by building for internal customers, care about usability as much as system design, and want to see your work directly improve how teams operate at scale, this is a role with clear, tangible impact.</p> <p><strong>A day in the life (Responsibilities)</strong><span data-sheets-root=\"1\"><br></span></p> <ul> <li>Drive end-to-end development of care agent tooling\u2014from design through production\u2014owning the full lifecycle and iterating based on agent feedback and operational metrics.</li> <li>Lead the design and development of next-generation Toast software services and applications that connect the contact center platform with backend systems, giving support teams real-time access to customer, account, device, and case information to deliver a seamless customer experience.</li> <li>Own the reliability and performance of business-critical agent tools, ensuring they remain fast and available in a high-throughput, always-on support environment.</li> <li>Partner closely with Product Management, Care, QA and other Software teams on the product roadmap and requirements to build a long term vision for Toast and&nbsp; translate operational needs into solutions that improve resolution speed and efficiency.</li> <li>Make pragmatic technical decisions that balance vendor platform capabilities, integration complexity, system reliability, and delivery speed\u2014operating effectively within real-world constraints.</li> <li>Lead technical design and architecture decisions, helping shape the foundation of Toast\u2019s care tooling as the platform evolves and scales.</li> <li>Mentor and support other engineers through code reviews, pairing, and technical guidance, fostering a culture of ownership, quality, and continuous improvement.</li> <li>Leverage cutting edge AI tools to enhance your development workflow, improve velocity, and help pioneer new approaches to building - contributing to a culture of innovation and productivity across the team.</li> </ul> <p><strong>What you'll need to thrive (Requirements)</strong></p> <ul> <li>8+ years of software engineering experience, with a strong track record building and operating production systems using Java, Kotlin, or other object-oriented languages.</li> <li>Experience designing and implementing AWS-native integrations, including Lambda-based access to backend services and event-driven architectures using services such as EventBridge or Kinesis.</li> <li>Proven ability to set technical direction for complex systems and lead work from architecture and design through launch, operation, and iteration.</li> <li>Demonstrated technical leadership, including driving alignment across engineering, product, operations, and business stakeholders.</li> <li>Experience integrating with third-party platforms and vendor systems while navigating external constraints and evolving APIs.</li> <li>Strong focus on reliability, security, and operational excellence, with an understanding of how system performance affects customers and business outcomes.</li> <li>Ability to turn operational workflows and evolving requirements into effective technical solutions, while building relationships and driving work across teams.</li> <li>Familiarity with modern AI-assisted development tools, such as Cursor, Claude, or MCP servers.</li> </ul> <p data-pm-slice=\"1 1 []\"><strong>AI at Toast</strong></p> <p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here are those who embrace changes that let us build more for our customers; it\u2019s a core part of our culture.</p> <p data-pm-slice=\"1 1 []\"><strong>Our Total Rewards Philosophy&nbsp;<br></strong>We strive to provide competitive compensation and benefits programs that help to attract, retain, and motivate the best and brightest people in our industry. Our total rewards package goes beyond great earnings potential and provides the means to a healthy lifestyle with the flexibility to meet Toasters\u2019 changing needs. Learn more about our benefits at&nbsp;<a class=\"c-link\" href=\"https://careers.toasttab.com/toast-benefits\" target=\"_blank\" data-stringify-link=\"https://careers.toasttab.com/toast-benefits\" data-sk=\"tooltip_parent\" data-remove-tab-index=\"true\">https://careers.toasttab.com/toast-benefits</a>.</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"description\"><p><span data-sheets-root=\"1\">The base salary range for this role is listed below. The starting salary will be determined based on skills, experience, and geographic location. In addition to base salary, our total rewards components include cash compensation (overtime, bonus/commissions if eligible), equity, and benefits. You can learn more about how we align pay with local labor markets in our <a class=\"in-cell-link\" href=\"https://careers.toasttab.com/us-pay-zones\" target=\"_blank\">Geographic Pay Zone Philosophy</a>.</span></p></div><div class=\"title\">Zone A</div><div class=\"pay-range\"><span>$193,000</span><span class=\"divider\">&mdash;</span><span>$309,000 USD</span></div></div><div class=\"pay-input\"><div class=\"title\">Zone B</div><div class=\"pay-range\"><span>$168,000</span><span class=\"divider\">&mdash;</span><span>$269,000 USD</span></div></div><div class=\"pay-input\"><div class=\"title\">Zone C</div><div class=\"pay-range\"><span>$151,000</span><span class=\"divider\">&mdash;</span><span>$242,000 USD</span></div></div></div><div class=\"content-conclusion\"><p><strong>How Toast Uses AI in its Hiring Process</strong></p> <p data-pm-slice=\"1 1 []\">Throughout the hiring proc",
-    "salary_range": null,
-    "status": "active",
-    "first_seen": "2026-11-14T17:56:55.833057",
-    "match_score": 68.7,
-    "technical_score": 66.7,
-    "experience_score": 60.0,
-    "reasoning": "Strong overlap on key technologies: java, mcp. Missing or unlisted keywords in master resume: aws. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
-    "match_details": {
-      "key_matches": [
-        "java",
-        "mcp"
-      ],
-      "missing_skills": [
-        "aws"
-      ]
-    },
-    "key_matches": [
-      "java",
-      "mcp"
-    ],
-    "missing_skills": [
-      "aws"
     ],
     "application_status": null
   },
@@ -1398,6 +1402,52 @@
       "postman",
       "python",
       "sql"
+    ],
+    "application_status": null
+  },
+  {
+    "id": 124,
+    "company_name": "Zscaler",
+    "company": {
+      "name": "Zscaler"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Senior Software Development Engineer",
+    "location": "Bangalore, IND; Mohali, IND",
+    "department": "AI Agents",
+    "employment_type": "Full-time",
+    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298643007",
+    "description": "<div class=\"content-intro\"><p data-pm-slice=\"1 1 []\">Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of private sites at the edge, the SASE-based Zero Trust Exchange is the world\u2019s largest in-line cloud security platform.</p> <p>We believe the future of work is Human + AI and are building an AI-native enterprise where human potential is amplified by machine intelligence to solve the world\u2019s hardest security challenges. Driven by deep customer obsession, we are committed to the mission, outcome, and to each other. We bring these commitments to life through three core behaviors: ownership and collaboration, trust through outcomes and impact, and a challenge culture with ongoing feedback. Ready to make an impact at the company pioneering security transformation in the AI era? Join us at Zscaler.</p></div><p><strong>Role</strong></p> <p>We are looking for an Agentic Automation Engineer to join our team. This is a hybrid role, reporting to the Director, Software Development Engineering.</p> <p>In this role, you will build and scale end-to-end regression testing, validation harnesses, and continuous verification for our high-reliability AI security infrastructure. You will design automated test frameworks, develop specialized test packages for agentic workflows, and partner closely with engineering and product management to ensure product quality prior to customer onboarding.</p> <p><strong>What you\u2019ll do (Role Expectations)</strong></p> <ul> <li>Design, develop, and maintain regression automation pipelines to continuously validate dev, alpha, beta, and production environments</li> <li>Build scalable test harnesses for non-standardized streaming protocols (e.g., MCP, gRPC, SignalR, SSE) and agentic communication flows</li> <li>Develop automated testing suites for Model Context Protocol (MCP) servers, tools, and Agent-to-Agent (A2A) policy controls</li> <li>Implement end-to-end integration tests covering identity lineage, agent sprawl scenarios, and upstream authentication mechanisms</li> <li>Collaborate with Forward Deployed Engineers, PMs, and core developers to catch product defects early and streamline design partner onboarding</li> </ul> <p><strong>Who You Are (Success Profile)</strong></p> <ul> <li>You thrive in ambiguity. You're comfortable building the path as you walk it. You thrive in a dynamic environment, seeing ambiguity not as a hindrance, but as the raw material to build something meaningful.</li> <li>You act like an owner. Your passion for the mission fuels your bias for action. You operate with integrity because you genuinely care about the outcome. True ownership involves leveraging dynamic range: the ability to navigate seamlessly between high-level strategy and hands-on execution.</li> <li>You are a problem-solver. You love running towards the challenges because you are laser-focused on finding the solution, knowing that solving the hard problems delivers the biggest impact.</li> <li>You are a high-trust collaborator. You are ambitious for the team, not just yourself. You embrace our challenge culture by giving and receiving ongoing feedback\u2014knowing that candor delivered with clarity and respect is the truest form of teamwork and the fastest way to earn trust.</li> <li>You are a learner. You have a true growth mindset and are obsessed with your own development, actively seeking feedback to become a better partner and a stronger teammate. You love what you do and you do it with purpose.</li> </ul> <p><strong>What We\u2019re Looking for (Minimum Qualifications)</strong></p> <ul> <li>Foundational understanding of AI/ML technologies and experience leveraging, securing, or positioning AI-driven solutions to optimize outcomes within your functional domain</li> <li>Bachelor\u2019s degree in Computer Science, Software Engineering, or a related field</li> <li>3+ years of experience in software test automation, test harness development, or quality engineering</li> <li>Strong programming and scripting experience in Go for building automated test suites</li> <li>Solid understanding of API testing, REST, gRPC, streaming web protocols, and microservices architecture</li> </ul> <p><strong>What Will Make You Stand Out (Preferred Qualifications)</strong></p> <ul> <li>Hands-on experience leveraging AI-assisted development tools or autonomous testing agents to accelerate test suite generation, failure triage, and continuous verification workflows</li> <li>Hands-on experience validating AI-driven frameworks, LLM/SLM tool-calling systems, or Model Context Protocol (MCP) integrations</li> <li>Familiarity with containerized execution environments (Docker, Kubernetes) and network-level traffic steering and proxies</li> </ul> <p>#LI-hybrid</p> <p>#LI-KM8</p><div class=\"content-conclusion\"><p data-pm-slice=\"1 3 []\">At Zscaler, we are committed to building a team that reflects the communities we serve and the customers we work with. We foster an inclusive environment that values all backgrounds and perspectives, emphasizing collaboration and belonging. Join us in our mission to make doing business seamless and secure.</p> <p>Our Benefits program is one of the most important ways we support our employees. Zscaler proudly offers comprehensive and inclusive benefits to meet the diverse needs of our employees and their families throughout their life stages, including:</p> <div class=\"has-nudge\" data-nudge-id=\"5eb9419b-6a4d-4451-bfa6-e2eb96084be0\"> <ul> <li>Various health plans</li> <li>Time off plans for vacation and sick time</li> <li>Parental leave options</li> <li>Retirement options</li> <li>Education reimbursement</li> <li>In-office perks, and more!</li> </ul> <div class=\"has-nudge\" data-nudge-id=\"5eb9419b-6a4d-4451-bfa6-e2eb96084be0\"> <p data-pm-slice=\"1 1 []\">Learn more about Zscaler's hybrid working model and benefits&nbsp;<a href=\"https://www.zscaler.com/candidate-resource-hub\" target=\"_blank\">here</a>.</p> </div> </div> <p>By applying for this role, you adhere to applicable laws, regulations, and Zscaler policies, including those related to security and privacy standards and guidelines.</p> <p class=\"p1\">Zscaler is committed to providing equal employment opportunities to all individuals. We strive to create a workplace where employees are treated with respect and have the chance to succeed. All qualified applicants will be considered for employment without regard to race, color, religion, sex (including pregnancy or related medical conditions), age, national origin, sexual orientation, gender identity or expression, genetic information, disability status, protected veteran status, or any other characteristic protected by federal, state, or local laws. <em>See more information by clicking on the </em><a href=\"https://www.eeoc.gov/sites/default/files/2023-06/22-088_EEOC_KnowYourRights6.12ScreenRdr.pdf\"><em>Know Your Rights: Workplace Discrimination is Illegal </em></a><em>link.</em></p> <p>Pay Transparency</p> <p>Zscaler complies with all applicable federal, state, and local pay transparency rules.</p> <p>Zscaler is committed to providing reasonable support (called accommodations or adjustments) in our recruiting processes for candidates who are differently abled, have long term conditions, mental health conditions or sincerely held religious beliefs, or who are neurodivergent or require pregnancy-related support.</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-01T20:30:03.383234",
+    "match_score": 55.1,
+    "technical_score": 42.9,
+    "experience_score": 95.0,
+    "reasoning": "Strong overlap on key technologies: api testing, mcp, model context protocol. Missing or unlisted keywords in master resume: agile, docker, kubernetes, microservices. Estimated required experience: ~3 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "api testing",
+        "mcp",
+        "model context protocol"
+      ],
+      "missing_skills": [
+        "agile",
+        "docker",
+        "kubernetes",
+        "microservices"
+      ]
+    },
+    "key_matches": [
+      "api testing",
+      "mcp",
+      "model context protocol"
+    ],
+    "missing_skills": [
+      "agile",
+      "docker",
+      "kubernetes",
+      "microservices"
     ],
     "application_status": null
   },
@@ -1872,58 +1922,6 @@
       "aws",
       "gcp",
       "scrum"
-    ],
-    "application_status": null
-  },
-  {
-    "id": 77,
-    "company_name": "Okta",
-    "company": {
-      "name": "Okta"
-    },
-    "ats_provider": "greenhouse",
-    "title": "Staff Software Engineer",
-    "location": "Bengaluru, India",
-    "department": "SW - Engineering Services-676",
-    "employment_type": "Full-time",
-    "url": "https://www.okta.com/company/careers/opportunity/8263825?gh_jid=8263825",
-    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p>We are looking for a Staff Software engineer who is passionate about writing the tools to integrate and support to build large-scale, high-demand software in a fast-paced agile environment. You will share our passion for test-driven development, continuous integration and automation to produce frequent high-quality releases.</p> <p>Our engineering team is fast, innovative and flexible; with a weekly release cycle and individual ownership. We expect great things from our engineers and reward them with stimulating new projects, emerging technologies and the chance to be part of a company that is changing the cloud computing landscape forever.</p> <p>You will get an opportunity to work in scaling our infrastructure to next generation. Our scale is already huge in running tens of thousands of tests for every commit automatically.&nbsp; This comes with challenges in speed by reducing compute time from days to few minutes.&nbsp;</p> <h3><strong>Responsibilities:</strong></h3> <p>Major areas of responsibility include:</p> <ul> <li>You will be part of the team that builds, maintains, and improves our highly-automated build, release and testing infrastructure.</li> <li>Scripting, tools-building, and automation are paramount to Okta Engineering; everybody automates. You will be creating and coding tools for internal use to support continuous delivery.&nbsp;</li> <li>Team up with Development, QA and OPS to continuously innovate and enhance our build and automation infrastructure</li> <li>Collaborate with peers and stake-holders to create new tools/process/technology.&nbsp; We use the latest technology from AWS and you can experiment, recommend, and implement new technologies in our build and CI system.</li> <li>Work with internal customers to roll-out projects and process, monitor adoption, collect feedback, and fine-tune the project to respond to internal customers\u2019 needs</li> </ul> <h3><strong>REQUIRED Knowledge, Skills, and Abilities:</strong></h3> <ul> <li>Experience in developing Continuous Delivery pipelines for a diverse set of projects using Java, Jenkins, AWS, Docker, Python, Ruby, Bash, and more&nbsp;</li> <li>Solid understanding of CI/CD release pipelines.</li> <li>Exposure to cloud infrastructures, such as AWS, GCP or Azure</li> <li>Experience working with Gradle, Bazel, Artifactory, Docker registry, npm registry</li> <li>Experience with AWS, its services, and its supporting tools (cost control, reporting, environment management).</li> <li>Ability to coordinate cross-functional work toward task completion.</li> <li>Experience in CircleCI and Github Actions is a plus</li> <li>Experience with Apple App Store and Android App Store Releases/Publishing is a plus</li> </ul> <p>&nbsp;</p> <h3><strong>Education and Training:</strong></h3> <ul> <li>B.S. in CS or equivalent</li> </ul> <p><br>L1-Hybrid</p> <p>P22385_3575625<br><br></p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
-    "salary_range": null,
-    "status": "active",
-    "first_seen": "2026-11-14T17:56:55.854288",
-    "match_score": 50.0,
-    "technical_score": 20.0,
-    "experience_score": 95.0,
-    "reasoning": "Strong overlap on key technologies: ci/cd, java. Missing or unlisted keywords in master resume: agile, aws, azure, docker, gcp. Estimated required experience: ~3 yrs (Profile matches: ~3.4 yrs).",
-    "match_details": {
-      "key_matches": [
-        "ci/cd",
-        "java"
-      ],
-      "missing_skills": [
-        "agile",
-        "aws",
-        "azure",
-        "docker",
-        "gcp",
-        "github actions",
-        "jenkins",
-        "python"
-      ]
-    },
-    "key_matches": [
-      "ci/cd",
-      "java"
-    ],
-    "missing_skills": [
-      "agile",
-      "aws",
-      "azure",
-      "docker",
-      "gcp",
-      "github actions",
-      "jenkins",
-      "python"
     ],
     "application_status": null
   },
