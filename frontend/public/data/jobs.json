@@ -1300,6 +1300,42 @@
     "application_status": null
   },
   {
+    "id": 129,
+    "company_name": "Coupa",
+    "company": {
+      "name": "Coupa"
+    },
+    "ats_provider": "lever",
+    "title": "Lead Software Engineer in Test (8+ years) - 11982",
+    "location": "Pune, India",
+    "department": "Development",
+    "employment_type": "Mid-Senior Level",
+    "url": "https://jobs.lever.co/coupa/896e39bc-6675-47d3-99cb-390ff9e53cd1",
+    "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to improve operating margins. Why join Coupa? Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with greater efficiency and visibility in their spend. Collaborative Culture: We value collaboration and teamwork, and our culture is driven by transparency, openness, and a shared commitment to excellence. Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other. Learn more on Life at Coupa blog and hear from our employees about their experiences working at Coupa. The Impact of a Lead Software Engineer in Test at Coupa: Coupa\u2019s Software Engineers in Test are part of a large Quality Engineering team who create high quality and maintainable code for automated test cases and frameworks while partnering with developers to create robust and high performing cloud-based software products. What You'll Do: : As a Lead Software Engineer in Test, you will be a key contributor on complex projects and initiatives, developing new test strategies and automation concepts. You will be responsible for ensuring quality criteria are met for all code or services delivered while meeting set timelines and working with other test engineers and developers. What You Will Bring to Coupa: : Bachelor\u2019s Degree in Computer Science, Information Systems or related field 8+ years of software development experience (in C#, Java, Python or Ruby) Strong object-oriented design and analysis skills Exceptional understanding of Quality Assurance methodologies 8+ years of experience writing test frameworks and using automation tools while guiding others",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-04T03:56:35.606677",
+    "match_score": 59.5,
+    "technical_score": 50.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: java. Missing or unlisted keywords in master resume: python. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "java"
+      ],
+      "missing_skills": [
+        "python"
+      ]
+    },
+    "key_matches": [
+      "java"
+    ],
+    "missing_skills": [
+      "python"
+    ],
+    "application_status": null
+  },
+  {
     "id": 9,
     "company_name": "Coupa",
     "company": {
