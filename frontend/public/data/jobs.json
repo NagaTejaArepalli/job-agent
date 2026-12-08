@@ -1156,50 +1156,6 @@
     "application_status": null
   },
   {
-    "id": 64,
-    "company_name": "Okta",
-    "company": {
-      "name": "Okta"
-    },
-    "ats_provider": "greenhouse",
-    "title": "Principal Software Engineer in Test",
-    "location": "Bengaluru, India",
-    "department": "SW Eng - Applications-674",
-    "employment_type": "Full-time",
-    "url": "https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905",
-    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Job Duties and Responsibilities:</strong></p> <p>&nbsp;</p> <ol> <li>Own and deliver complex, cross-team quality initiatives end-to-end \u2014 from ambiguous problem definition through architecture, implementation, and production rollout with minimal oversight</li> <li>Lead technical design discussions and drive stakeholder alignment on test strategy, architecture, and quality standards across engineering, product, and design</li> <li>Generate original solutions to ambiguous or previously unsolved quality problems; use sound engineering judgment when there is no obvious answer</li> <li>Anticipate, communicate, and manage quality and release risk across team boundaries; make prioritization trade-offs in partnership with engineering leadership</li> <li>Champion CI/CD, observability, monitoring/alerting, and production-hygiene practices, and drive their adoption beyond your own team</li> <li>Guide new and existing engineers on execution of sub-tasks within larger quality initiatives; raise the bar on code review standards for reliability, performance, security, and maintainability</li> <li>Partner with Engineering, Product, Design, Support, and Field/CSM teams to identify recurring customer issues and drive systemic product and process improvements</li> <li>Respond to and help resolve critical production issues/customer escalations during on-call rotation, driving root-cause analysis</li> <li>Mentor engineers, contribute to hiring and interviewing, and help improve engineering culture across the team and adjacent teams</li> <li>Drive adoption of AI powered testing capabilities \u2014 such as AI-assisted test case/script generation, self-healing test automation, and AI-driven test coverage or anomaly/log analysis \u2014 to improve quality engineering efficiency and coverage across teams</li> <li>Evaluate emerging AI tooling and agentic testing frameworks, and lead pilots to integrate them into existing automation and CI/CD pipelines</li> </ol> <p><br><br></p> <p><strong>Minimum REQUIRED Knowledge, Skills, and Abilities:</strong></p> <p>&nbsp;</p> <ol> <li>&nbsp;8+ years of quality/test engineering experience with deep, hands-on test automation expertise across API, end-to-end, and performance/scale testing</li> <li>&nbsp;8+ years of experience building and scaling automation frameworks using Java (or equivalent object-oriented language), including UI and/or API testing tooling</li> <li>&nbsp;5+ years of experience designing and executing performance, load, and reliability testing (e.g., JMeter, Gatling) and using results to influence engineering decisions</li> <li>&nbsp;5+ years of experience with observability and diagnostic tooling (Splunk, Datadog, Grafana), SQL, and Unix/Linux systems</li> <li>&nbsp;Demonstrated ability to independently own and deliver cross-team, ambiguous technical projects without oversight, including planning, scoping, and production readiness (scalability, monitoring, alerting, resource efficiency)</li> <li>&nbsp;Proven track record of influencing technical direction and driving alignment across multiple teams and stakeholders (engineering, product, design)</li> <li>&nbsp;Strong written and verbal communication skills; experience leading technical design discussions and building stakeholder buy-in</li> <li>&nbsp;Experience mentoring engineers and contributing to team hiring/interviewing processes</li> <li>Hands-on experience applying AI/ML tools to quality engineering \u2014 e.g., LLM-based test/code generation, AI coding assistants (Copilot, Cursor, Claude Code), self-healing test frameworks, or AI-driven anomaly/log analysis</li> <li>&nbsp;Ability to quickly learn new technologies, evaluate trade-offs, and provide technical direction to others</li> </ol> <p><br><br></p> <p><strong>&nbsp;Education and Training:</strong></p> <p>&nbsp;B.S. in Computer Science or related field, or equivalent practical experience. Advanced degree a plus.</p> <p>#LI-Hybrid</p> <p>#P22344_3487329</p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
-    "salary_range": null,
-    "status": "active",
-    "first_seen": "2026-11-14T17:56:55.848828",
-    "match_score": 59.5,
-    "technical_score": 50.0,
-    "experience_score": 60.0,
-    "reasoning": "Strong overlap on key technologies: api testing, ci/cd, java. Missing or unlisted keywords in master resume: jmeter, linux, sql. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
-    "match_details": {
-      "key_matches": [
-        "api testing",
-        "ci/cd",
-        "java"
-      ],
-      "missing_skills": [
-        "jmeter",
-        "linux",
-        "sql"
-      ]
-    },
-    "key_matches": [
-      "api testing",
-      "ci/cd",
-      "java"
-    ],
-    "missing_skills": [
-      "jmeter",
-      "linux",
-      "sql"
-    ],
-    "application_status": null
-  },
-  {
     "id": 65,
     "company_name": "Okta",
     "company": {
@@ -2035,6 +1991,50 @@
     "technical_score": 33.3,
     "experience_score": 60.0,
     "reasoning": "Strong overlap on key technologies: ci/cd, java. Missing or unlisted keywords in master resume: agile, aws, gcp, scrum. Estimated required experience: ~12 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "ci/cd",
+        "java"
+      ],
+      "missing_skills": [
+        "agile",
+        "aws",
+        "gcp",
+        "scrum"
+      ]
+    },
+    "key_matches": [
+      "ci/cd",
+      "java"
+    ],
+    "missing_skills": [
+      "agile",
+      "aws",
+      "gcp",
+      "scrum"
+    ],
+    "application_status": null
+  },
+  {
+    "id": 131,
+    "company_name": "Okta",
+    "company": {
+      "name": "Okta"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Staff Software Engineer",
+    "location": "Bengaluru",
+    "department": "SW Eng - Core Identity",
+    "employment_type": "Full-time",
+    "url": "https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545",
+    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><div class=\"SingleJob-content\"> <p>Okta is The World\u2019s Identity Company. We free everyone to safely use any technology, anywhere, on any device or app. Our flexible and neutral products, Okta Platform and Auth0 Platform, provide secure access, authentication, and automation, placing identity at the core of business security and growth.</p> <p>At Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we\u2019re looking for lifelong learners and people who can make us better with their unique experiences.&nbsp;</p> <p>Join our team! We\u2019re building a world where Identity belongs to you.</p> <p><strong>Authentication Experience</strong></p> <p>Okta supports a wide variety of organizations across both the Workforce and Consumer spaces. These diverse environments present unique challenges; no two organizations have the same requirements when it comes to the desired authentication experience for their end users. We are dedicated to striking the perfect balance between robust security and effortless usability. We are constantly building cutting-edge authentication mechanisms designed to make access seamless, specifically tailored for the fast-paced, user-centric world of consumer identity and security-centric world of workforce identity.</p> <p>If you are driven to innovate, passionate about the intersection of product flexibility and security, and want to help shape how the world connects to technology\u2014we\u2019d love for you to join us.</p> <p><strong>Job Duties and Responsibilities:</strong></p> <ul> <li>Collaborate with cross-functional teams (Architects, QA, Product, Documentation, and UX teams) to ideate, design and implement features that drive the core authentication experience for users in the Workforce and Customer identity landscape</li> <li>Propose and align on technical strategy and tactical/long term roadmap</li> <li>Produce technical designs, proposals, and architectural decisions</li> <li>Develop high-quality, maintainable software components with comprehensive unit/functional tests</li> <li>Participate in code reviews, providing feedback and ensuring adherence to coding standards and security best practices</li> <li>Contribute to technical documentation and knowledge sharing within the team</li> <li>Mentor and coach junior engineers</li> </ul> <p>&nbsp;</p> <p><strong>Minimum Requirements</strong><strong>:</strong></p> <ul> <li>7+ years of strong hands-on experience designing &amp;&nbsp; developing enterprise software using <strong>Java with Springboot</strong></li> <li>Deep proficiency in object-oriented programming principles, design patterns, server-side technologies, distributed system concepts(caching, asynchronous processing, multi-threading) and performance optimization</li> <li>Expert understanding of secure coding practices, <strong>authentication/authorization protocols </strong>(FIDO2/WebAuthn, SSO, OAuth, OIDC, SAML etc.), and identity management concepts</li> <li>Experience designing and building scalable, distributed systems and RESTful APIs</li> <li>Skilled in debugging and troubleshooting complex java codebase&nbsp;</li> <li>Passionate about writing clean, maintainable and scalable code with a deep focus on security</li> <li>Solid experience with <strong>cloud infrastructure platforms</strong> particularly AWS and GCP and databases</li> <li>Proven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools</li> <li>Excellent communication and interpersonal skills and proven ability to work with cross-functional(Product/Design/QA) and geo-distributed teams&nbsp;</li> <li>Lead and mentor junior engineers</li> </ul> <p><strong>Nice to have</strong>:</p> <ul> <li>Experience with phishing-resistant authentications such as Passkeys, Smart Card or Okta FastPass</li> <li>Some experience with basic UI development</li> </ul> <p><strong>Education and Training:</strong></p> <ul> <li>Bachelor\u2019s degree in Computer Science or equivalent experience</li> <li>7+ years of software development experience, with at least 8 years of experience designing and building enterprise grade software using Java at scale</li> </ul> <p>REQ5311</p> </div><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-08T13:57:58.421733",
+    "match_score": 50.3,
+    "technical_score": 33.3,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: ci/cd, java. Missing or unlisted keywords in master resume: agile, aws, gcp, scrum. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
     "match_details": {
       "key_matches": [
         "ci/cd",
@@ -3142,6 +3142,38 @@
     "application_status": null
   },
   {
+    "id": 108,
+    "company_name": "Rubrik",
+    "company": {
+      "name": "Rubrik"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Software Engineer",
+    "location": "bangalore",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8349847?gh_jid=8349847",
+    "description": "<p class=\"p1\"><span class=\"s1\"><strong>Location : Pune<br>About Team &amp; About Role:</strong></span></p> <p>&nbsp;</p> <p>As a Software Engineer (SE) in the Continuous Product Delivery (CPD) team, you will play a key role in providing long term stability and last mile delight to our customers. You will work closely with the core engineering team, product, and support org.</p> <p>You will be working across Rubrik releases on our on-premise data backup &amp; management offering, with a focus on the identity and access layer that secures it. You are expected to develop a strong understanding of our product and engineering architecture \u2014 particularly how authentication and authorization flow through the system, including our integrations with enterprise identity providers, directory services, and certificate-based trust chains.</p> <p>We are seeking a highly skilled Golang developer with deep, practical experience in identity protocols (OIDC/OAuth 2.0, SAML 2.0) and applied cryptography/PKI. As a Software Engineer on this team, you will be responsible for designing, building, and hardening the systems that authenticate users, machines, and services across our platform \u2014 reasoning carefully about threat models, not just shipping features. You should have strong programming and troubleshooting skills, excellent design skills, and a solid understanding of distributed systems, OS fundamentals, and networking. The successful candidate will preferably have working knowledge of Active Directory and be able to work independently and as part of a team.</p> <p>&nbsp;</p> <div id=\"message-list-preview-list_1678950356.205689\" class=\"c-virtual_list__item c-virtual_list__item--initial-activeitem\" data-qa=\"virtual-list-item\" data-item-key=\"1678950356.205689\"> <div class=\"c-message_kit__background c-message_kit__background--hovered p-message_pane_message__message c-message_kit__message\" data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\"> <div class=\"c-message_kit__hover c-message_kit__hover--hovered\" data-qa-hover=\"true\"> <div class=\"c-message_kit__actions c-message_kit__actions--default\"> <div class=\"c-message_kit__gutter\"> <div class=\"c-message_kit__gutter__right\" data-qa=\"message_content\"> <div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\"> <div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\"> <div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\"> <div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\"> <div class=\"p-rich_text_block\"> <div class=\"p-rich_text_section\">&nbsp;</div> <div><strong>Responsibilities</strong><br><br></div> <ul> <li>Design, build, and harden identity and access flows \u2014 OIDC/OAuth 2.0, SAML 2.0, Active Directory integrations \u2014 that sit in front of mission-critical systems.</li> <li>Own token and assertion lifecycle correctness: issuance, validation, expiry, rotation, and failure-mode handling for JWT/JWKS and SAML assertions.</li> <li>Apply strong applied-cryptography and PKI practices (X.509 certs, key rotation, TLS) to keep the auth path secure by default, not as an afterthought.</li> <li>Build and maintain reverse-proxy/HTTP-layer components (TLS termination, header handling) that front customer authentication traffic.</li> <li>Debug and resolve customer-facing identity/access issues, working with support to triage escalations quickly.</li> <li>Contribute to build/release and cross-platform packaging (Linux deb/rpm, Windows MSI) as needed.</li> <li>Maintain a small Windows companion application written in C#/.NET.</li> <li>Write and enhance end-to-end tests covering auth flows, failure modes, and edge cases (clock skew, revoked tokens, malformed assertions, etc.).</li> <li>Document known issues, workarounds, and design decisions in the team knowledge base as the team and product mature.</li> <li>Communicate clearly with product and engineering stakeholders on design tradeoffs, security posture, and escalation status.</li> </ul> <div><br><strong>Requirements</strong><br><br><strong>Must-have</strong></div> <ul> <li>Strong hands-on programming skills in <strong>Golang</strong>.</li> <li>Deep, practical knowledge of identity protocols: <strong>OIDC/OAuth 2.0</strong> and <strong>SAML 2.0</strong> \u2014 including token/assertion internals, standard flows, and failure modes.</li> <li>Working knowledge of<strong> Active Directory</strong>.</li> <li>Applied cryptography/PKI experience: <strong>X.509, JWT/JWKS, key rotation, TLS</strong>.</li> <li>Strong security engineering discipline \u2014 comfortable reasoning about threat models and building software to protect mission-critical systems, not just make features work.</li> <li>Solid understanding of OS fundamentals, networking, and concurrency.</li> <li>Working knowledge of Linux; comfortable writing shell/bash scripts.</li> <li>Simple, effective written and verbal communication.</li> </ul> <div><strong>Nice-to-have</strong></div> <ul> <li>Directory internals (schema, bind operations).</li> <li>HTTP internals and reverse proxying (TLS, header injection).</li> <li>Build/release and cross-platform packaging (Linux deb/rpm, Windows MSI).</li> <li>Secret-manager internals, Redis, Win32, policy engines.</li> <li>Basic C#/.NET (to maintain the companion app).</li> </ul> </div> </div> </div> </div> </div> </div> </div> </div> </div> </div> </div> <div id=\"message-list-preview-list_1678950426.678869\" class=\"c-virtual_list__item\" data-qa=\"virtual-list-item\" data-item-key=\"1678950426.678869\"> <div class=\"c-message_kit__background p-message_pane_message__message c-message_kit__message\" data-qa=\"message_container\" data-qa-unprocessed=\"false\" data-qa-placeholder=\"false\"> <div class=\"c-message_kit__hover\" data-qa-hover=\"true\"> <div class=\"c-message_kit__actions c-message_kit__actions--above\"> <div class=\"c-message_kit__gutter\"> <div class=\"c-message_kit__gutter__left\">&nbsp;</div> </div> </div> </div> </div> </div><div class=\"content-conclusion\"><h2>Join Us in Securing and Accelerating the World's AI Transformation</h2> <p>Rubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so security is never the reason ambition stalls.</p> <p><a href=\"https://www.linkedin.com/company/rubrik-inc/mycompany/verification/\">Linkedin</a> | <a href=\"https://twitter.com/rubrikinc\">X (formerly Twitter)</a> | <a href=\"https://www.instagram.com/rubrikinc/\" target=\"_blank\">Instagram</a> |&nbsp;<a href=\"https://www.rubrik.com\">Rubrik.com</a></p> <h2>Inclusion @ Rubrik</h2> <p>At Rubrik, we are dedicated to fostering a culture where people from all backgrounds are valued, feel they belong, and believe they can succeed. Our commitment to inclusion is at the heart of our mission to secure the world\u2019s data.</p> <p>Our goal is to hire and promote the best talent, regardless of background. We continually review our hiring practices to ensure fairness and strive to create an environment where every employee has equal access to opportunities for growth and excellence. We believe in empowering everyone to bring their authentic selves to work and achieve their fullest potential.</p> <h3>Our inclusion strategy focuses on three core areas of our business and culture:</h3> <ul> <li> <p style=\"line-height: 1;\">Our Company: We are committed to building a merit-based organization that offers equal access to growth and success for all employees globally. Your potential is limitless here.</p> </li> <li style=\"line-height: 1;\"> <p>Our Culture: We strive to create an inclusive atmosphere where individuals from all backgrounds feel a strong sense of belonging, can thrive, and do their best work. Your contributions help us innovate and break boundaries.</p> </li> <li> <p style",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-11-17T11:30:29.623894",
+    "match_score": 39.0,
+    "technical_score": 0.0,
+    "experience_score": 95.0,
+    "reasoning": "Missing or unlisted keywords in master resume: linux. Estimated required experience: ~3 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [],
+      "missing_skills": [
+        "linux"
+      ]
+    },
+    "key_matches": [],
+    "missing_skills": [
+      "linux"
+    ],
+    "application_status": null
+  },
+  {
     "id": 79,
     "company_name": "Okta",
     "company": {
@@ -3186,6 +3218,94 @@
       "postgresql",
       "sql",
       "typescript"
+    ],
+    "application_status": null
+  },
+  {
+    "id": 132,
+    "company_name": "Okta",
+    "company": {
+      "name": "Okta"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Staff Software Engineer",
+    "location": "Bengaluru",
+    "department": "SW Eng - Applications",
+    "employment_type": "Full-time",
+    "url": "https://www.okta.com/company/careers/opportunity/8450541?gh_jid=8450541",
+    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Title: Staff Software Engineer, Lifecycle Management</strong></p> <p><strong>Company Description:</strong></p> <p>Okta is the leading independent provider of enterprise identity. The Okta Identity Cloud enables organizations to securely connect the right people to the right technologies at the right time. With over 6,500 pre-built integrations to applications and infrastructure providers, Okta customers can easily and securely use the best technologies for their business. Over 7,950 organizations, including 20th Century Fox, JetBlue, Nordstrom, Slack, Teach for America and Twilio, trust Okta to help protect the identities of their workforces and customers</p> <p><strong>Position Description:</strong></p> <p>The Okta platform provides directory services, single sign-on, strong authentication, provisioning, workflow, and built in reporting. It runs in the cloud on a secure, reliable, extensively audited platform and integrates deeply with on premises applications, directories, and identity management systems.</p> <p>We are looking for an experienced Staff Software Engineer to work on our Lifecycle Management (LCM) Platform team with focus on enhancing and managing services for Imports (Joiner, Mover, Leaver paradigm), Syncing and Provisioning identities and access policies i.e., users, groups, roles, entitlements, etc. These features allow customers the flexibility to link and enhance their business processes with Okta\u2019s identity management product. This role is to build, design solutions, and maintain our platform for scale.</p> <p>&nbsp;</p> <p><strong>Job Duties and Responsibilities:</strong></p> <ul> <li>Work with senior engineering team in major development projects, design and implementation</li> <li>Interface with cross-functional teams (Architects, QA, Product, Technical Support, Documentation, and UX teams) to develop LCM infrastructure and connectors to on-prem and cloud apps</li> <li>Analyze/Refine Requirements with Product Management.</li> <li>Partner with our Product Development, QA, and Site Reliability Engineering teams for scoping the development and deployment work.</li> <li>Quick prototyping to validate scale and performance.</li> <li>Design and implement core, high-performance, scalable software components.</li> <li>Design &amp; Implement features with functional and unit tests along with monitoring and alerts</li> <li>Conduct code reviews, analysis and performance tuning</li> <li>Work with QA team to outline and implement comprehensive test coverage for broad features</li> <li>Troubleshooting and support for&nbsp; customer issues and debugging from logs (Splunk, Syslogs, etc.)&nbsp;</li> <li>Provide technical leadership and mentorship to more junior engineers</li> </ul> <p><strong>Required knowledge, skills, and abilities:</strong></p> <ul> <li>The ideal candidate is someone who is experienced building software systems to manage and deploy reliable and performant infrastructure and product code at scale on a cloud infrastructure</li> <li>8+ years of Software Development in Java, preferably significant experiences with Hibernate and Spring Boot.</li> <li>6+ years of development experience building services, internal tools and frameworks</li> <li>2+ years experience automating and deploying large scale production services in AWS, GCP or similar.</li> <li>Deep understanding of infrastructure level technologies: caching, stream processing, resilient architectures</li> <li>Experience working with relational databases, ideally MySQL, PostgreSQL or GraphDB</li> <li>Experience with RESTful APIs.</li> <li>Ability to work effectively with distributed teams and people of various backgrounds</li> <li>Lead and mentor junior engineers.</li> </ul> <p><strong>Nice to haves:</strong></p> <ul> <li>Experience with server-side technologies including caching, asynchronous processing, and multi-threading.</li> <li>Experience in TDD.</li> <li>Experience with UI development or javascript frameworks</li> <li>Knowledge of Identity and Access Management protocols and technologies: OAuth, OpenID Connect, SAML, SCIM</li> <li>Microsoft Azure management APIs, ADFS, Office 365 or Microsoft\u2019s Directory Synchronization Tool </li> </ul> <p><strong>Education and Training:</strong></p> <ul> <li>B.S. Computer Science or related field</li> </ul> <p>#LI-Hybrid<br><br></p> <p>#REQ5316</p> <p>&nbsp;</p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-08T13:57:58.422117",
+    "match_score": 38.9,
+    "technical_score": 12.5,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: java. Missing or unlisted keywords in master resume: aws, azure, gcp, javascript, mysql. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "java"
+      ],
+      "missing_skills": [
+        "aws",
+        "azure",
+        "gcp",
+        "javascript",
+        "mysql",
+        "postgresql",
+        "tdd"
+      ]
+    },
+    "key_matches": [
+      "java"
+    ],
+    "missing_skills": [
+      "aws",
+      "azure",
+      "gcp",
+      "javascript",
+      "mysql",
+      "postgresql",
+      "tdd"
+    ],
+    "application_status": null
+  },
+  {
+    "id": 91,
+    "company_name": "Rubrik",
+    "company": {
+      "name": "Rubrik"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Senior Technical Program Manager - IT GTM",
+    "location": "Bangalore",
+    "department": "Information Technology & Services",
+    "employment_type": "Full-time",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8222564?gh_jid=8222564",
+    "description": "<h2><strong>About the Role</strong></h2> <p>We are seeking an accomplished and highly driven Senior Technical Program Manager to lead strategic IT programs to enable business capabilities for Sales, Marketing and Finance functions. This role sits in the central IT PMO where you will own planning and delivery of high-impact cross-functional programs that span Go-To-Market, Marketing automation, Web marketing, Finance, Sales Compensation, and Partner enablement. You will provide visible leadership, accountability, and governance across initiatives, from intake and prioritization through execution, go-live, and post-implementation optimization.</p> <p>The ideal candidate is a hands-on program leader with a proven track record delivering complex technology programs, a deep understanding of Sales &amp; Marketing or Finance processes, and exceptional collaboration skills to partner effectively with business stakeholders and technical teams.</p> <h2><strong>What You\u2019ll Do</strong></h2> <h3><strong>Program Strategy &amp; Governance</strong></h3> <ul> <li>Define, champion, and execute the programs, aligned to company-wide business objectives, Business strategy, and annual planning priorities.</li> <li>Lead one or more concurrent, complex programs involving one or more of these domains - CRM, CPQ, Marketing Automation, Web Marketing, Sales Performance Management, Procure-to-Pay, Revenue and Sales Commissions.</li> <li>Champion responsible use of LLMs (e.g. Claude) in business workflows, setting guardrails for security, compliance, and data privacy in collaboration with InfoSec and Legal.</li> <li>Partner with IT and business teams to translate business goals (Pipeline growth, Conversion, retention, Marketing efficiency, Partner performance, etc) into clear program charters, success metrics, and implementation plans.</li> <li>Establish program governance (cadence, forums, decision-making, risk and issue management, scope control) for these programs.</li> <li>Implement and continuously improve a unified Program Management framework and tooling (e.g., JIRA, Confluence).</li> <li>Leverage AI into the overall SDLC in alignment and lead the IT team\u2019s transition to AI SDLC.</li> </ul> <h3><strong>Program Delivery &amp; Execution</strong></h3> <ul> <li>Create and own the program plan including cross-functional key deliverables. Negotiate and get cross functional alignment. Partner with Business and IT teams to align and commit on the program Scope, Schedule and Resources.</li> <li>Own the full lifecycle: demand intake, scoping, solution approach, detailed planning, execution, testing / UAT, deployment, stabilization, and post-go-live optimization.</li> <li>Build and manage integrated plans that cover business milestones, technical delivery, dependencies, data and reporting, and change management.</li> <li>Track scope, timeline, budget, and quality, proactively identify risks and interdependencies and drive mitigations and trade-off decisions with stakeholders.</li> </ul> <h3><strong>Business Domain Leadership</strong></h3> <ul> <li>Partner with Sales Operations, Marketing Operations, Product Operations, Channel/Partner teams, Finance and Commissions to prioritize and deliver programs across:</li> <ul> <li>CRM (i.e. CPQ Cloud, Salesforce Sales Cloud, Service Cloud, Marketing integrations)</li> <li>Marketing automation and web marketing (i.e. Marketo, Adobe Experience Manager, campaign and lead lifecycle)</li> <li>Sales performance management and commissions (i.e. Xactly Incent)</li> <li>Partner portals and enablement tools</li> <li>Revenue, Procure-to-Pay</li> </ul> <li>Ensure solutions are designed with scalability, data quality, compliance, and user experience in mind.</li> </ul> <h3><strong>Stakeholders, Vendors &amp; Continuous Improvement</strong></h3> <ul> <li>Act as the central point of contact across business stakeholders and IT delivery teams.</li> <li>Facilitate alignment between business stakeholders, product managers, architects, developers, QA, data engineers, and admins for each program.</li> <li>Communicate program status, risks, decisions, and outcomes clearly to both technical and non-technical audiences, including senior leadership.</li> <li>Drive structured stakeholder engagement, including steering committees, executive readouts, business reviews, and change-management updates.</li> <li>Partner with Procurement, Finance, and Legal to manage vendor relationships, SaaS licensing, and contracts across Sales &amp; Marketing tools.</li> <li>Track budgets and spend across programs, provide regular financial updates, including forecasts, variances, and cost-saving opportunities.</li> <li>Ensure vendors and system integrators deliver to contracted scope, quality, and timelines.</li> <li>Champion best practices in program management, GTM process design, and application lifecycle management for Sales &amp; Marketing IT.</li> <li>Identify and drive continuous improvement initiatives that reduce manual work, improve data quality, and enhance user experience.</li> <li>Mentor project managers, business analysts, and scrum masters, foster a culture of accountability, collaboration, and continuous learning.</li> </ul> <h2><strong>Experience You\u2019ll Need</strong></h2> <ul> <li>10-15 years of progressive experience in IT program / project management, technology consulting, or enterprise applications, with at least 5+ years leading Sales &amp; Marketing or Finance programs.</li> <li>Understanding of Sales &amp; Marketing and Finance processes across lead lifecycle, opportunity management, forecasting, campaign management, sales performance management, commissions, and partner programs.</li> <li>Hands-on experience delivering complex programs on CRM and marketing platforms (e.g., Salesforce Sales Cloud / Service Cloud, Marketo, Adobe Experience Manager, or equivalent).</li> <li>Hands-on proficiency with generative AI platforms (e.g., Claude, Gemini, ChatGPT) to automate project documentation, accelerate decision-making, and streamline cross-functional workflows.</li> <li>Demonstrated ability to leverage LLMs and prompt engineering to synthesize complex program data, conduct rapid risk analysis, and produce executive-level reporting.</li> <li>Track record of integrating frontier AI tools into daily program management practices to enhance operational velocity, optimize stakeholder communication, and drive efficient problem-solving.</li> <li>Demonstrated ability to lead cross-functional, global teams and manage stakeholders at multiple levels, including senior business leaders.</li> <li>Proven track record establishing program governance, managing budgets, and driving projects to successful completion in fast-paced environments.</li> <li>Proficiency with Agile and hybrid delivery models, and with project / program management tools such as JIRA, Confluence, Smartsheet, or similar.</li> <li>Strong analytical and problem-solving skills, with the ability to define business cases, quantify ROI, and make data-driven decisions.</li> </ul> <h2><strong>Preferred Qualifications</strong></h2> <ul> <li>Bachelor\u2019s degree in Information Technology, Computer Science, Business Administration, Engineering, or a related field. A Masters degree is a plus.</li> <li>Experience in high-growth technology companies working closely with global Sales, Marketing, and GTM Operations teams.</li> <li>Formal program / project management certifications (e.g., PMP, PMI-ACP, PRINCE2, SAFe, Certified Scrum Master or equivalent).</li> </ul><div class=\"content-conclusion\"><h2>Join Us in Securing and Accelerating the World's AI Transformation</h2> <p>Rubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so security is never the reason ambition stalls.</p> <p><a ",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-11-14T17:56:55.873337",
+    "match_score": 38.2,
+    "technical_score": 25.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: jira. Missing or unlisted keywords in master resume: agile, confluence, scrum. Estimated required experience: ~15 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "jira"
+      ],
+      "missing_skills": [
+        "agile",
+        "confluence",
+        "scrum"
+      ]
+    },
+    "key_matches": [
+      "jira"
+    ],
+    "missing_skills": [
+      "agile",
+      "confluence",
+      "scrum"
     ],
     "application_status": null
   },
