@@ -860,6 +860,56 @@
     "application_status": null
   },
   {
+    "id": 139,
+    "company_name": "Toast",
+    "company": {
+      "name": "Toast"
+    },
+    "ats_provider": "greenhouse",
+    "title": "QA Engineer II",
+    "location": "Bengaluru, Karnataka ,India",
+    "department": "R & D : Engineering : Guest",
+    "employment_type": "Full-time",
+    "url": "https://careers.toasttab.com/jobs?gh_jid=8302709",
+    "description": "<p><strong>Toast Overview:&nbsp;</strong></p> <p>Toast is a rapidly growing SAAS product company building the first all-in-one restaurant management software platform. Toast\u2019s Android tablet based system helps restaurants operate more efficiently and connect with their customer base in new and innovative ways. We\u2019re growing fast and have a customer base comprised of cafes, restaurants, bars and nightclubs across the country. We work hard and care about our customers\u2019 success and we have a lot of fun doing it. As a company, we move fast and have a lot of opportunities for career growth, so if you\u2019re passionate about your work and want to be in a fun and growing industry, join us! You will be helping Toast to grow our business internationally.</p> <p>Bready to make a change?</p> <p>We\u2019re not your traditional tech company and we don\u2019t aim to be. Going against the grain is in our DNA. Building a revolutionary product begins with revolutionary thinking. That\u2019s why we value diversity of thought, background and lived experience. Together, we empower restaurants of all sizes to build great teams, increase revenue, improve operations, and delight their guests. We pair our deep understanding of the restaurant industry with powerful cloud based software and restaurant-grade hardware to deliver an intuitive all-in-one platform. Join us on our mission to empower the restaurant community to delight guests, do what they love, and thrive.&nbsp;</p> <p><strong>We are Toasters</strong></p> <p>Diversity, Equity, and Inclusion is Baked into our Recipe for Success.At Toast our employees are our secret ingredient. When they are powered to succeed, Toast succeeds.</p> <p>The restaurant industry is one of the most diverse industries. We embrace and are excited by this diversity, believing that only through authenticity, inclusivity, high standards of respect and trust, and leading with humility will we be able to achieve our goals.</p> <p>Baking inclusive principles into our company and diversity into our design provides equitable opportunities for all and enhances our ability to be first in class in all aspects of our industry. Toast is named as One of the Best Places to Work in 2024 by Glassdoor.</p> <p><strong>Are you bready* for a change?</strong></p> <p>Toast is scaling rapidly and with that growth comes an exciting new opportunity to join one of our earliest and impactful lines of business in Bangalore. Toast is looking for a Quality Assurance Engineer to join its team focused on building impactful capabilities that empower restaurants to drive Guest engagement, retention and growth. The team will help shape the future of how restaurants use technology to connect with their guests - increasingly through AI-powered tools and experiences that drive automation, personalization and smarter decision-making. You will be a key part of a high-impact, high-ownership engineering team solving complex challenges in a fast-moving product space.&nbsp;</p> <p>You will enable restaurants by playing a critical role in testing features in this domain.The Toast platform processes tens of millions of requests per day, and this number grows constantly as we add new locations , integrations , partners to our ecosystem and expand to new geographies. You will be one of the impactful technologists , accountable for business growth in the Guest integration team. This is a mission-critical system on which our restaurants rely for their livelihood, so Quality , Reliability and Scalability are paramount.</p> <p><strong>About this </strong><strong><em>roll</em></strong><strong>*:</strong></p> <p>As a QA-II on our team, you will be:</p> <ul> <li>Collaborating with Product , Design(UI) and Development stakeholders to understand the requirements.</li> <li>Creating and implementing comprehensive test plans.</li> <li>Conducting and participating in test plan and test strategy reviews.</li> <li>Testing new features and regressions across our suite of hardware and software products.&nbsp;</li> <li>Create defects for requirement deviations, assign priority and severity and escalate if needed.&nbsp;</li> <li>Collaborating and assisting the project teams to triage and reproduction of defects, debugging of customer issues,validate fixes and attending sprint ceremonies.</li> <li>Work with other QA engineers and developers to adapt a test automation strategy.</li> <li>Increase Automation test case coverage by developing reusable scripts, brining test efficiency by using automation for release testing.&nbsp;</li> <li>Actively contribute towards product design and roadmap discussions by pitching ideas from a quality perspective.</li> <li>Keeping current with tools such as Jira, Confluence, TestRail, automation products etc.</li> </ul> <p><strong>Do you have the right ingredients*?</strong></p> <ul> <li>4+ years of experience in Quality Assurance.</li> <li>Ability to learn and understand complex business logic and find creative ways to test it.</li> <li>Design and deliver test plans for a significant component, set of features, mid-size application, or service.&nbsp;</li> <li>Have a solid understanding of the test strategies and methodologies used in your technology domain (and how to best apply them). Example API testing using postman, Web Application testing (Desktop, Toast Hardware and Mobile Apps), Automated testing using Selenium , Playwright etc.</li> <li>Possess an appetite for automation and are aware of automation frameworks, methodologies &amp; tools</li> <li>Your test plan, scripts and test case reviews tend to be rapid and uneventful. You provide useful feedback for changes submitted by others.&nbsp;</li> <li>Your automation test scripts are maintainable and reusable, identify bugs and do not produce false positives.&nbsp;</li> <li>You make improvements to your team\u2019s testing processes and question the defined set of tests.&nbsp;</li> <li>You have established good working relationships with team members and peers working on related software.&nbsp;</li> <li>Commitment to quality, user experience, and using your \u201cget unblocked\u201d attitude for continuous learning and problem solving.</li> <li>Ability to thrive in a dynamic environment.</li> </ul> <p><strong>Special Sauce* (Extra Ingredients)</strong></p> <ul> <li>Strong familiarity with Test Automation frameworks for backend and frontend tech stacks.</li> <li>Understanding and hands on experience with testing of Fintech,Payments Products and services.</li> </ul> <p><strong>Our Tech Stack</strong></p> <p>Toast\u2019s products run on a stack that ranges from Guest and restaurant-facing Android tablets to backend services in Java to internal, guest-facing and restaurant-facing web apps(Single Page Applications). Our backend services follow a microservice architecture written using Java 8 and DropWizard. Many of our services use REST and GraphQL architectures. We use AWS extensively, ranging from S3 to RDS to Lambda. We have our own platform for dealing with user management, service elevations and robust load balancing. Toast stores data in a set of sharded Postgres databases and utilizes Apache Spark for large scale data workloads including query and batch processing. The front-end is built primarily using React and ES6. The main Toast POS application is an Android application written in Java and Kotlin. For data between tablets and our cloud platform we operate RabbitMQ clusters as well as direct tablet communication to the back end.</p> <p><strong>What you'll need to thrive (Requirements)</strong></p> <p data-pm-slice=\"1 1 []\"><strong>AI at Toast</strong></p> <p>At Toast, one of our company values is that we're hungry to build and learn. We believe learning new AI tools empowers us to build for our customers faster, more independently, and with higher quality. We provide these tools across all disciplines, from Engineering and Product to Sales and Support, and are inspired by how our Toasters are already driving real value with them. The people who thrive here",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-15T22:41:51.777373",
+    "match_score": 72.7,
+    "technical_score": 66.7,
+    "experience_score": 80.0,
+    "reasoning": "Strong overlap on key technologies: api testing, graphql, java, jira, playwright, selenium. Missing or unlisted keywords in master resume: aws, confluence, postman. Estimated required experience: ~4 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "api testing",
+        "graphql",
+        "java",
+        "jira",
+        "playwright",
+        "selenium"
+      ],
+      "missing_skills": [
+        "aws",
+        "confluence",
+        "postman"
+      ]
+    },
+    "key_matches": [
+      "api testing",
+      "graphql",
+      "java",
+      "jira",
+      "playwright",
+      "selenium"
+    ],
+    "missing_skills": [
+      "aws",
+      "confluence",
+      "postman"
+    ],
+    "application_status": null
+  },
+  {
     "id": 125,
     "company_name": "Commvault",
     "company": {
