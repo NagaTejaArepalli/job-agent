@@ -2588,6 +2588,46 @@
     "application_status": null
   },
   {
+    "id": 140,
+    "company_name": "Okta",
+    "company": {
+      "name": "Okta"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Staff Software Engineer - Windows",
+    "location": "Bengaluru",
+    "department": "SW Eng - Applications",
+    "employment_type": "Full-time",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8487643",
+    "description": "<div class=\"content-intro\"><p><strong>Secure Every Identity, from AI to Human<br><br></strong>Identity is the key to unlocking the potential of AI. Okta secures AI by building the trusted, neutral infrastructure that enables organizations to safely embrace this new era. This work requires a relentless drive to solve complex challenges with real-world stakes. We are looking for builders and owners who operate with speed and urgency and execute with excellence.<br><br>This is an opportunity to do career-defining work. We're all in on this mission. If you are too, let's talk.</p></div><p><strong>Get to know Okta</strong></p> <p>Okta is The World\u2019s Identity Company. We free everyone to safely use any technology, anywhere, on any device or app. Our flexible and neutral products, Okta Platform and Auth0 Platform, provide secure access, authentication, and automation, placing identity at the core of business security and growth.</p> <p>At Okta, we celebrate a variety of perspectives and experiences. We are not looking for someone who checks every single box - we\u2019re looking for lifelong learners and people who can make us better with their unique experiences.&nbsp;</p> <p>Join our team! We\u2019re building a world where Identity belongs to you.</p> <p><strong>OnPrem MFA Agents</strong></p> <p>Okta's MFA integrations for third-party systems bring Okta's strong authentication to places that traditionally sit outside the cloud. They cover Windows logon and Remote Desktop, Active Directory Federation Services (AD FS) and on-premises apps protected by the Okta On-Prem MFA agent. Lightweight agents and plugins run inside the customer's environment. They intercept the sign-in, send the user through a policy-driven Okta MFA challenge, and let access through only after the user verifies their identity.</p> <p>The integrations also support regulated, high-assurance workflows. One example is Electronic Prescribing for Controlled Substances (EPCS) in Epic Hyperspace and Hyperdrive, where clinicians must complete strong two-factor authentication to sign controlled-substance prescriptions. For organizations, that means one consistent MFA experience and policy set across both cloud and legacy systems, without rebuilding the apps they already depend on.</p> <p>If you are driven to innovate, passionate about the intersection of product flexibility and security, and want to help shape how the world connects to technology, we'd love for you to join us.</p> <p><strong>Job Duties and Responsibilities:</strong></p> <ul> <li>Collaborate with cross-functional teams (QA, Product, Support, UX) for seamless integration.</li> <li>Propose and align on technical strategy</li> <li>Gather and refine requirements with Product and Engineering teams for prototyping Windows client components.</li> <li>Following best practices, contribute to technical designs, proposals, and architectural decisions.</li> <li>Develop high-quality, maintainable software components with comprehensive unit/functional tests.</li> <li>Participate in code reviews, providing feedback and ensuring adherence to coding standards and security best practices.</li> <li>Contribute to technical documentation and knowledge sharing within the team.</li> <li>Mentor and coach junior engineers</li> </ul> <p><strong>Minimum Requirements:</strong></p> <ul> <li>Deep technical expertise in C# and .NET framework/core application development.</li> <li>Prior experience as TechLead</li> <li>Proven track record of engineering and delivering robust on-premise enterprise software products.</li> <li>Proficient in object-oriented programming principles, design patterns, and best practices for writing clean, maintainable, and scalable code.</li> <li>Proven experience with Agile methodologies (Scrum/Kanban), CI/CD pipelines, and automation tools.</li> <li>Skilled in debugging and troubleshooting .NET applications using tools like Visual Studio Debugger, WinDbg, and profilers or other platform-specific debuggers on Windows or Linux.</li> <li>Hands-on experience implementing or integrating authentication protocols such as RADIUS or RSA SecurID</li> <li>Familiarity with cloud platforms, databases, and front-end frameworks.</li> <li>Familiarity with Windows installer and deployment workflows (e.g., MSI, WiX).</li> <li>Excellent communication and interpersonal skills.</li> </ul> <p><strong>Nice to have:</strong></p> <ul> <li>Experience with Windows IPC mechanisms (COM, Pipes, RPC, Sockets) and kernel debugging.</li> <li>Windows UI frameworks like WPF and XAML for desktop apps (or frameworks such as Avalonia UI)</li> <li>Good understanding of IAM protocols (FIDO, WebAuthn, SSO, SAML, OAuth) and identity management best practices.</li> <li>Knowledge of cybersecurity principles, secure coding practices, and certifications like CISSP or Security+.</li> </ul> <p><strong>Education and Training:</strong></p> <ul> <li>Bachelor\u2019s degree in Computer Science or equivalent experience.</li> <li>8+ years of software development experience, with at least 8 years of experience designing and building enterprise software on Windows.</li> </ul> <p>#LI-Hybrid<br>#REQ5461</p><div class=\"content-conclusion\"><p><strong>The Okta Experience</strong></p> <ul> <li><a href=\"http://rewards.okta.com\">Supporting Your Well-Being</a>&nbsp;</li> <li><a href=\"https://www.okta.com/company/okta-for-good/\">Driving Social Impact&nbsp;</a></li> <li><a href=\"https://www.okta.com/company/talent-connection-community/\">Developing Talent and Fostering Connection + Community</a></li> </ul> <p>We are intentional about connection. Our global community, spanning over 20 offices worldwide, is united by a drive to innovate. Your journey begins with an immersive, in-person onboarding experience designed to accelerate your impact and connect you to our mission and team from day one.<br><br>Okta is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, ancestry, marital status, age, physical or mental disability, or status as a protected veteran. We also consider for employment qualified applicants with arrest and convictions records, consistent with applicable laws.<br><br>If reasonable accommodation is needed to complete any part of the job application, interview process, or onboarding please&nbsp;<a href=\"https://docs.google.com/forms/d/1EfiEYZrIyhA2X4Fijk0R3RKYOzNoS3wtvyM4nhbZnXE/edit\">use this Form</a> to request an accommodation.<br><br>Notice for New York City Applicants &amp; Employees: Okta may use Automated Employment Decision Tools (AEDT), as defined by New York City Local Law 144, that use artificial intelligence, machine learning, or other automated processes to assist in our recruitment and hiring process. In accordance with NYC Local Law 144, if you are an applicant or employee residing in New York City, please&nbsp;<a href=\"https://talent.okta.com/new-york-city-aedt-notice.html\">click here</a> to view our full NYC AEDT Notice.</p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-16T13:59:23.083249",
+    "match_score": 45.8,
+    "technical_score": 25.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: ci/cd. Missing or unlisted keywords in master resume: agile, linux, scrum. Estimated required experience: ~8 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "ci/cd"
+      ],
+      "missing_skills": [
+        "agile",
+        "linux",
+        "scrum"
+      ]
+    },
+    "key_matches": [
+      "ci/cd"
+    ],
+    "missing_skills": [
+      "agile",
+      "linux",
+      "scrum"
+    ],
+    "application_status": null
+  },
+  {
     "id": 100,
     "company_name": "Pure Storage",
     "company": {
