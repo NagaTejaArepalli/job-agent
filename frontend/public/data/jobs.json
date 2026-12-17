@@ -36,6 +36,38 @@
     "application_status": null
   },
   {
+    "id": 12,
+    "company_name": "Coupa",
+    "company": {
+      "name": "Coupa"
+    },
+    "ats_provider": "lever",
+    "title": "Principal QE Engineer/Architect - Automation Testing (10+ Years)- 11936",
+    "location": "Pune, India",
+    "department": "Development",
+    "employment_type": "Mid-Senior Level",
+    "url": "https://jobs.lever.co/coupa/075c6567-6afd-4374-9431-34cc3fe5807b",
+    "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a global network of 10M+ buyers and suppliers. We empower you with the ability to predict, prescribe, and automate smarter, more profitable business decisions to improve operating margins. Why join Coupa? Pioneering Technology: At Coupa, we're at the forefront of innovation, leveraging the latest technology to empower our customers with greater efficiency and visibility in their spend. Collaborative Culture: We value collaboration and teamwork, and our culture is driven by transparency, openness, and a shared commitment to excellence. Global Impact: Join a company where your work has a global, measurable impact on our clients, the business, and each other. Learn more on Life at Coupa blog and hear from our employees about their experiences working at Coupa. The Impact of a Principal Engineer/Architect at Coupa: The Architect serves as a technical authority and strategic leader, driving the transformation into an AI-first QE organization. This role is responsible for architecting and developing custom AI testing frameworks and proprietary AI tools designed specifically to test, evaluate, and validate AI-driven products, ensuring high reliability, performance, and scalability across enterprise systems. What You'll Do: : AI Frameworks & Tool Development \u25cf AI Product Test Frameworks: Design, architect, and build custom test automation frameworks and evaluation pipelines for golden data sets & real time production data explicitly engineered to test non-deterministic AI models and AI-native applications. \u25cf Custom AI Tooling Creation: Develop proprietary AI-driven tooling, including synthetic data generators, LLM evaluation harnesses, prompt regression suites, and self-healing test automation engines. \u25cf Cross-Department Tooling Standards: Provide technical leadership on the design and adoption of AI test tools and automation strategies extending across multiple product departments. Scope of Position & Strategic Impact \u25cf Strategic Architectural Direction: Lead critical, multi-dimensional initiatives that define the technical and business direction of quality engineering across the enterprise. \u25cf Executive Technical Advice: Provide expert technical advice and counsel to executive leadership on broader company initiatives and AI safety/quality gates. \u25cf Critical Problem Resolution: Solve complex design issues and critical technical bottlenecks that impact future products, AI capabilities, and business growth. Knowledge, Innovation & Practice Creation \u25cf AI Quality Practice Evolution: Continually evaluate current quality practices and invent new AI-first strategies to systematically test AI hallucinations, model drift, bias, and output accuracy. \u25cf Cross-Discipline Expertise: Apply subject matter expertise across software architecture, machine learning pipelines, data engineering, and test automation. \u25cf Groundbreaking Methods: Employ innovative, groundbreaking testing methodologies and frameworks to evaluate next-generation AI features. Supervision, Leadership & Communication \u25cf Organizational Goal Setting: Help define long-term organizational goals, establishing ROI benchmarks for internal AI testing tools and framework adoption. \u25cf Engineering Mentorship & Influence: Provide specialized technical guidance, and mentorship to senior engineers across cross-functional teams & influence the adoption of AI Tools across teams. \u25cf Industry Representation: Build internal decision-maker networks and represent the company as a technical spokesperson at external AI and quality engineering industry forums. What You Will Bring to Coupa: : \u25cf Minimum of 10 years experience working as Principal Engineer or Architect with r ecent 2-4 years of experience in building AI Tooling, Agentic testing frameworks, Eval Pipelines, Architecting real time production data feedback loops & Data Quality standards etc. \u25cf Architectural Experience: Proven experience in technical architectural leadership for complex enterprise platforms. \u25cf Must-Have Technical Expertise: Advanced fluency in programming languages and deep knowledge of building the \"connective tissue\" between non-deterministic AI outputs and deterministic enterprise systems. \u25cf AI Tool & Framework Engineering: Hands-on experience shipping LLM-powered features and building custom test frameworks, model evaluation harnesses, or automated testing tools. \u25cf Agentic Frameworks: F amiliarity with or hands-on experience using open-standard agentic architectures (e.g., LangChain, AutoGen, MCP). \u25cf The \"Builder\" Mindset: A strong drive to build side projects and the ability to move rapidly from a blank page to functional, \"pluggable\" AI components. \u25cf Strategic Problem Solving: S trong problem-solving and analytical skills, including the ability to debug complex systems by relying on logs, traces, and evals rather than guessing. \u25cf Technical Leadership: Experience leading cross-functional teams, managing stakeholders (exec-level, cross-region), and providing technical agility in an evolving environment.",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-11-14T17:56:55.821267",
+    "match_score": 89.5,
+    "technical_score": 100.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: mcp. High title alignment with core SDET / Automation specialization. Estimated required experience: ~10 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "mcp"
+      ],
+      "missing_skills": []
+    },
+    "key_matches": [
+      "mcp"
+    ],
+    "missing_skills": [],
+    "application_status": null
+  },
+  {
     "id": 1,
     "company_name": "CRED",
     "company": {
@@ -1685,6 +1717,48 @@
       "kubernetes",
       "microservices",
       "pytest",
+      "python"
+    ],
+    "application_status": null
+  },
+  {
+    "id": 141,
+    "company_name": "Pure Storage",
+    "company": {
+      "name": "Pure Storage"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Engineering Manager - Quality Engineering FA File systems",
+    "location": "Bangalore, India",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8475907",
+    "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p> <p>This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p></div><h2>About the role</h2> <p>As the Engineering Manager for the FA Files Systems Quality Engineering team, you will lead a newly forming team of Quality Engineers and Software Test Developers responsible for the quality, automation, and release readiness of Files Systems FlashArray capabilities. You will combine people leadership, technical judgment, and execution discipline to build a high-performing team and a scalable quality function in Bangalore.</p> <p><strong>&nbsp;</strong></p> <p>The team will work at the intersection of software, hardware, firmware, infrastructure, and customer use cases. You will partner closely with Development, Product Management, Release, Support, and peer QE teams to identify coverage gaps, influence testability and architecture, translate roadmap needs into practical test strategy, and deliver high-confidence releases in a modern CI/CD environment.</p> <p><strong>&nbsp;</strong></p> <p>This role requires a balance of coaching and accountability, technical depth and delegation, near-term execution and long-term capability building. It is an opportunity to shape how FA Files Systems QE scales as the product and business continue to grow.</p> <h2>Should you accept this challenge\u2026</h2> <ul> <li>Build, lead, coach, and grow a team of Quality Engineers and test framework engineers focused on automation, coverage, and product quality.</li> <li>Define and execute the FA Files Systems quality strategy, including risk-based test coverage, automation priorities, shift-left quality, and release-readiness criteria.</li> <li>Establish a strong Bangalore QE team culture built on ownership, customer impact, technical excellence, open communication, and continuous improvement.</li> <li>Partner with Development, Product Management, Release, Support, Systems, and Hardware teams to identify new use cases, quality gaps, dependencies, and opportunities to improve customer outcomes.</li> <li>Drive predictable delivery by setting priorities, aligning stakeholders, removing roadblocks, managing interrupts, and ensuring the team is working on the highest-value problems.</li> <li>Participate early in product requirements, architecture, and design reviews to improve testability, observability, diagnosability, and long-term product quality.</li> <li>Lead the team\u2019s contribution to Files Systems NPI and roadmap programs, including hardware and firmware qualification, platform refreshes, drive and controller programs, networking and protocol capabilities, QoS, upgrades, and resiliency.</li> <li>Operationalize shift-left testing through Files Systems system testing and SSTv2 across development, feature, master, and release branches, with meaningful acceptance, smoke, regression, upgrade, and soak signals.</li> <li>Improve the reliability and efficiency of automation frameworks, libraries, CI/CD pipelines, testbed configuration, test execution, failure triage, and quality dashboards.</li> <li>Use engineering quality metrics to make progress visible and guide decisions\u2014for example coverage, automation backlog, pass rate, signal-to-noise ratio, test stability, defect discovery phase, blocker aging, release risk, and time to triage.</li> <li>Convert customer escalations, release learnings, and root-cause analysis into durable test coverage, better tooling, and process improvements that prevent recurrence.</li> <li>Mentor engineers through regular feedback, career development, hiring, onboarding, technical coaching, and day-to-day leadership.</li> <li>Be hands-on enough to understand the team\u2019s workflows, dashboards, test environments, and failure modes, while empowering technical owners to make and grow through technical decisions.</li> <li>Represent the team in roadmap reviews, quarterly planning, release reviews, and executive updates; communicate risks clearly and early.</li> </ul> <h2>Technical scope of the team</h2> <p>The Files Systems QE team\u2019s scope includes Files Systems FA quality across software, hardware, firmware, and system behavior, including:</p> <p><strong>&nbsp;</strong></p> <ul> <li>Files Systems and NPI validation for new platforms, controllers, drives, NICs, firmware, factory images, and platform refresh programs.</li> <li>Storage resiliency and lifecycle testing, including failover, fault injection, drive and HBA behavior, power and hardware events, recovery, and upgrade/NDU paths.</li> <li>Block and protocol-level coverage, including NVMe/NVMe-oF, FC/HBA, IO behavior, QoS, performance, and interoperability scenarios.</li> <li>Files Systems LRT and SSTv2 strategy, including 8-hour acceptance coverage, 24-hour smoke coverage, two-week regression and scale coverage, upgrade coverage, and aged-testbed execution.</li> <li>Stage 4 and CI/CD integration across development and release branches, with stable, actionable, and observable quality signals.</li> <li>Test automation frameworks, reusable libraries, workload and torture infrastructure, parallel execution, testbed compliance, and automated environment discovery and recovery.</li> <li>AI-assisted test design, automation development, log analysis, anomaly detection, triage, release-blocker assessment, and engineering productivity improvements.</li> </ul> <h2>What you\u2019ll need to bring to this role\u2026</h2> <ul> <li>15+ years of relevant industry experience, including 3+ years of hands-on technical leadership and people management experience.</li> <li>Proven experience hiring, mentoring, developing, and scaling engineering teams.</li> <li>Strong background in software test strategy, system quality, test automation, and release readiness for complex products.</li> <li>Experience in enterprise storage, distributed systems, infrastructure, networking, firmware, hardware-software integration, or an adjacent domain.</li> <li>Experience building or evolving automation frameworks, developer tools, CI/CD workflows, and engineering infrastructure that improve quality and release velocity.</li> <li>Experience driving shift-left testing, test-driven development, or quality ownership in CI/CD-based engineering environments.</li> <li>Strong technical depth and credibility in architecture, design, debugging, and test strategy discussions.</li> <li>Strong Python skills or comparable hands-on coding experience used to build test automation, tooling, diagnostics, or developer productivity solutions.</li> <li>Experience with Linux, distributed systems, storage protocols, hardware qualification, fault injection, system testing, or long-running reliability testing.</li> <li>Excellent analytical, problem-solving, written, and verbal communication skills.</li> <li>Demonstrated ability to work across globally distributed teams and align multiple engineering stakeholders.</li> <li>Bachelor\u2019s degree in Computer Science, Computer Engineering, or a related field\u2014or equivalent practical experience.</li> </ul> <h2>Nice to have</h2> <ul> <li>Experience with FlashArray, enterprise storage platforms, or storage systems operating at scale.</li> <li>Experience with NPI, hardware qualification, drive/firmware validation, or platform bring-up.</li> <li>Experience with Jenkins or comparable CI systems, test result dashboards, observability, and automated failure classification.</li> <li>Experience with performance, scale, longevity, resiliency, upgrade, or customer-like workload testing.</li> <li>Experience using AI-assisted engineering ",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-17T09:18:59.954643",
+    "match_score": 54.0,
+    "technical_score": 40.0,
+    "experience_score": 60.0,
+    "reasoning": "Strong overlap on key technologies: ci/cd, parallel execution. Missing or unlisted keywords in master resume: jenkins, linux, python. Estimated required experience: ~15 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [
+        "ci/cd",
+        "parallel execution"
+      ],
+      "missing_skills": [
+        "jenkins",
+        "linux",
+        "python"
+      ]
+    },
+    "key_matches": [
+      "ci/cd",
+      "parallel execution"
+    ],
+    "missing_skills": [
+      "jenkins",
+      "linux",
       "python"
     ],
     "application_status": null
