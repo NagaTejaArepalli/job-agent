@@ -4360,6 +4360,44 @@
     "application_status": null
   },
   {
+    "id": 146,
+    "company_name": "Pure Storage",
+    "company": {
+      "name": "Pure Storage"
+    },
+    "ats_provider": "greenhouse",
+    "title": "Member of Technical Staff - Quality engineer",
+    "location": "Bangalore, India",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "url": "https://job-boards.greenhouse.io/purestorage/jobs/8190456",
+    "description": "<div class=\"content-intro\"><p>Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.</p> <p>This type of work\u2014work that changes the world\u2014is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.</p></div><h2 data-path-to-node=\"0\">THE ROLE</h2> <p data-path-to-node=\"1\">Join our Quality Engineering team to validate how FlashArray storage performs under modern virtualization and container orchestration workloads. In this role, you will ensure seamless reliability across the compute and storage layers\u2014testing how hypervisors and container platforms interact with enterprise storage under real-world load and failure conditions. Operating at the intersection of systems validation and automation, you will play a critical role in uncovering high-impact defects before releases reach our customers.</p> <h2 data-path-to-node=\"3\">WHAT YOU\u2019LL DO</h2> <ul data-path-to-node=\"4\"> <li> <p data-path-to-node=\"4,0,0\"><strong data-path-to-node=\"4,0,0\" data-index-in-node=\"0\">Design Virtualization System Tests:</strong> Build and execute end-to-end test scenarios covering VM provisioning, snapshots, clones, migration, and failover across storage and compute layers.</p> </li> <li> <p data-path-to-node=\"4,1,0\"><strong data-path-to-node=\"4,1,0\" data-index-in-node=\"0\">Validate Interoperability at Scale:</strong> Test how FlashArray storage, hypervisors, and container platforms (Kubernetes, Docker) operate together under heavy load and failure conditions.</p> </li> <li> <p data-path-to-node=\"4,2,0\"><strong data-path-to-node=\"4,2,0\" data-index-in-node=\"0\">Automate &amp; Build Triage Tooling:</strong> Develop scalable end-to-end automation workflows and internal tools to execute, manage, and triage large volumes of test scripts efficiently.</p> </li> <li> <p data-path-to-node=\"4,3,0\"><strong data-path-to-node=\"4,3,0\" data-index-in-node=\"0\">Reproduce &amp; Root-Cause Issues:</strong> Partner closely with Development, Support, and escalation teams to replicate customer-reported bugs, identify root causes, and drive resolutions.</p> </li> <li> <p data-path-to-node=\"4,4,0\"><strong data-path-to-node=\"4,4,0\" data-index-in-node=\"0\">Close Quality Gaps:</strong> Continuously analyze test coverage, document defects clearly, and translate customer-found issues into permanent automated validation to prevent recurrence.</p> </li> </ul> <h2 data-path-to-node=\"6\">WHAT YOU BRING</h2> <h3 data-path-to-node=\"7\">Core Qualifications</h3> <ul data-path-to-node=\"8\"> <li> <p data-path-to-node=\"8,0,0\"><strong data-path-to-node=\"8,0,0\" data-index-in-node=\"0\">Education:</strong> Bachelor\u2019s degree in Computer Science, or equivalent practical experience.</p> </li> <li> <p data-path-to-node=\"8,1,0\"><strong data-path-to-node=\"8,1,0\" data-index-in-node=\"0\">System Testing &amp; Automation:</strong> 7+ years of system testing experience, including designing and maintaining end-to-end test automation using <strong data-path-to-node=\"8,1,0\" data-index-in-node=\"137\">Python</strong> (or a similar scripting language).</p> </li> <li> <p data-path-to-node=\"8,2,0\"><strong data-path-to-node=\"8,2,0\" data-index-in-node=\"0\">Containers &amp; Virtualization:</strong> Hands-on experience qualifying enterprise products on container platforms (<strong data-path-to-node=\"8,2,0\" data-index-in-node=\"104\">Kubernetes, Docker</strong>) and working with at least one virtualization platform (<strong data-path-to-node=\"8,2,0\" data-index-in-node=\"179\">VMware, Hyper-V, or OpenStack</strong>).</p> </li> <li> <p data-path-to-node=\"8,3,0\"><strong data-path-to-node=\"8,3,0\" data-index-in-node=\"0\">Operating Systems &amp; Environments:</strong> Practical experience across operating systems (<strong data-path-to-node=\"8,3,0\" data-index-in-node=\"81\">Linux, Solaris, Windows</strong>), with the ability to independently configure and maintain complex test environments.</p> </li> <li> <p data-path-to-node=\"8,4,0\"><strong data-path-to-node=\"8,4,0\" data-index-in-node=\"0\">Problem Solving &amp; Collaboration:</strong> Strong analytical skills, the ability to prioritize effectively across multiple projects, and clear, collaborative communication.</p> </li> </ul> <h3 data-path-to-node=\"9\">Preferred Qualifications</h3> <ul data-path-to-node=\"10\"> <li> <p data-path-to-node=\"10,0,0\">Experience with enterprise storage protocols (<strong data-path-to-node=\"10,0,0\" data-index-in-node=\"46\">Fibre Channel, FCoE, iSCSI, NVMe</strong>).</p> </li> <li> <p data-path-to-node=\"10,1,0\">A working understanding of how underlying storage features are exposed to and consumed by hypervisors and container orchestrators.</p> </li> </ul> <p>&nbsp;</p> <p>&nbsp;#LI-ONSITE #LI-KS2</p><div class=\"content-conclusion\"><p><strong>WHAT YOU CAN EXPECT FROM US:</strong></p> <ul> <li><strong>Innovation</strong>: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.</li> <li><strong>Growth</strong>: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology\u2122, Fortune's Best Workplaces in the Bay Area\u2122, and certified as a Great Place to Work\u00ae!</li> <li><strong>Team</strong>: We build each other up and set aside ego for the greater good.</li> </ul> <p>And because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out <a href=\"http://benefits.everpuredata.com/\">http://benefits.everpuredata.com/ </a>for more information.</p> <p><strong>ACCOMMODATIONS AND ACCESSIBILITY:</strong></p> <p>Candidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at <a href=\"mailto:TA-Ops@purestorage.com\">TA-Ops@purestorage.com</a> if you\u2019re invited to an interview.</p> <p><strong>OUR COMMITMENT TO A STRONG AND INCLUSIVE TEAM:</strong></p> <p>We\u2019re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn\u2019t just accepted but embraced. That\u2019s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.</p> <p>Everpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.</p> <p style=\"text-align: center;\"><strong>Join us and bring your best.</strong></p> <p style=\"text-align: center;\"><strong>Bring your bold.</strong></p> <p style=\"text-align: center;\"><strong>Pure and simple.</strong></p></div>",
+    "salary_range": null,
+    "status": "active",
+    "first_seen": "2026-12-22T09:53:00.372361",
+    "match_score": 32.0,
+    "technical_score": 0.0,
+    "experience_score": 60.0,
+    "reasoning": "Missing or unlisted keywords in master resume: docker, kubernetes, linux, python. Estimated required experience: ~7 yrs (Profile matches: ~3.4 yrs).",
+    "match_details": {
+      "key_matches": [],
+      "missing_skills": [
+        "docker",
+        "kubernetes",
+        "linux",
+        "python"
+      ]
+    },
+    "key_matches": [],
+    "missing_skills": [
+      "docker",
+      "kubernetes",
+      "linux",
+      "python"
+    ],
+    "application_status": null
+  },
+  {
     "id": 96,
     "company_name": "Pure Storage",
     "company": {
